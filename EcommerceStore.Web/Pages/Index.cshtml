@@ -1,0 +1,30 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4 fw-bold">🛍️ Welcome To ShopEasy</h1>
+    <p class="lead text-muted">Your one-stop shop for electronics, fashion, and more!</p>
+
+    <a class="btn btn-primary btn-lg mt-3" asp-page="/Products/Index">
+        Browse Product    
+    </a>
+</div>
+
+<hr class="my-5" />
+<div class="row text-center">
+    <div class="col-md-4">
+        <h3>📦 Fast Delivery</h3>
+        <p>Get Your Products delivered within 2-3 buisness days</p>
+    </div>
+    <div class="col-md-4">
+        <h3>💳 Secure Payments</h3>
+        <p>Pay safely using credit cards, debit cards, or PayPal.</p>
+    </div>
+    <div class="col-md-4">
+        <h3>⭐ Quality Products</h3>
+        <p>Only top-rated items from trusted sellers.</p>
+    </div>
+</div>

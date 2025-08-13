@@ -1,0 +1,36 @@
+﻿@page "{id:int}"
+@model EcommerceStore.Web.Pages.Orders.DetailsModel
+@{
+    ViewData["title"] = "Order Summary";
+}
+<h2>Thankyou For Your Payemnt</h2>
+<h2>Order #@Model.order.Id Details</h2>
+
+<p><strong>Order Date:</strong> @Model.order.OrderDate.ToLocalTime().ToString("g")</p>
+<p><strong>Total Amount:</strong> $@Model.order.TotalAmount</p>
+
+<h3>Items:</h3>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Unit Price</th>
+            <th>Subtotal</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.order.OrderItems)
+        {
+            <tr>
+                <td>@item.Product.Name</td>
+                <td>@item.Quantity</td>
+                <td>$@item.UnitPrice</td>
+                <td>$@(item.Quantity * item.UnitPrice)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-page="/Products/Index" class="btn btn-primary">Continue Shopping</a>
+

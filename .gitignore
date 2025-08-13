@@ -1,0 +1,62 @@
+# Ignore Visual Studio temporary files, build results, and
+# user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+# Uncomment if you have local NuGet packages
+# *.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+!**/packages/build/
+
+# Azure publish settings
+*.PublishSettings
+# Exclude appsettings with secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# DotNet Core tooling
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# VS Code
+.vscode/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# User-specific files
+*.rsuser
+*.sln.docstates
+
+# EF Core Migrations (only ignore if generated locally and not to be shared)
+# Uncomment to ignore
+# Migrations/
+
+# Logs
+*.log
+
+# Others
+node_modules/
+dist/
+wwwroot/lib/

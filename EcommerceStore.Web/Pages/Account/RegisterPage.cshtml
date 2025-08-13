@@ -1,0 +1,42 @@
+﻿@page
+@model EcommerceStore.Web.Pages.Account.RegisterPageModel
+@{
+    ViewData["Title"] = "Registration Page";
+}
+
+<div class="container mt-5" style="max-width: 500px">
+    <div class="card shadow-lg">
+        <div class="card-header bg-light text-black">
+            <h4 class="mb-0">📝 Create Account</h4>
+        </div>
+        <div class="card-body">
+            <form method="Post">
+                <div class="mb-3">
+                    <label asp-for="RegisterRequest.UserName" class="form-label"></label>
+                    <input asp-for="RegisterRequest.UserName" class="form-control" />
+                    <span asp-validation-for="RegisterRequest.UserName" class="text-danger"/>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="RegisterRequest.Password" class="form-label"></label>
+                    <input asp-for="RegisterRequest.Password" class="form-control" type="password" />
+                    <span asp-validation-for="RegisterRequest.Password" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="RegisterRequest.Role" class="form-label"></label>
+                    <select asp-for="RegisterRequest.Role" class="form-select">
+                        <option value="">-- Select Role --</option>
+                        <option value="Customer">Customer</option>
+                        <option value="Admin">Admin</option>
+                    </select>
+                    <span asp-validation-for="RegisterRequest.Role" class="text-danger"></span>
+                </div>
+
+                <button type="submit" class="btn btn-dark w-100">Register</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+

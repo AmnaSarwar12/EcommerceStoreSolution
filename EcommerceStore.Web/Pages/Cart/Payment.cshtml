@@ -1,0 +1,14 @@
+﻿@page
+@model EcommerceStore.Web.Pages.Cart.PaymentModel
+@{
+    ViewData["Title"] = "Payment";
+}
+
+<h2>Payment for Order #@Model.OrderId</h2>
+<p>Total Amount: <strong>@Model.TotalAmount.ToString("C")</strong></p>
+
+<form method="post" asp-page-handler="Pay">
+    <input type="hidden" asp-for="OrderId" />
+    <button type="submit" class="btn btn-success">💳 Pay Now</button>
+</form>
+
